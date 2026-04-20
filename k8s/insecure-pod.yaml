@@ -10,3 +10,4 @@ spec:
       securityContext:
         privileged: true   # ❌ critical issue
         #added line to check issues 
+        #Check for the issues
